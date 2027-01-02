@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Adwait Desai, Software and AI Engineer. M.S. CS at CU Boulder, graduating May 2027."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Adwait Desai, Software and AI Engineer. M.S. CS at CU Boulder, graduating May 2027."></picture>
 
 I'm an AI Engineer Intern at C-Suite Comp, working on data pipelines and LLM features. In my own projects I care most about one question: how do you know the AI is right?
 

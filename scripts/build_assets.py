@@ -161,7 +161,7 @@ COVERS = dict(frontdoor=("Front Door: a caller's request is verified before a be
 
 OUT.mkdir(exist_ok=True)
 for name, t in THEMES.items():
-    (OUT / f"hero-{name}.svg").write_text(hero(t))
+    (OUT / f"banner-{name}.svg").write_text(hero(t))
     (OUT / f"milestones-{name}.svg").write_text(milestones(t))
     for key, (title, fn) in COVERS.items():
         bg = f'<rect width="540" height="240" rx="14" fill="{t["bg"]}"/>'

@@ -70,19 +70,19 @@ A model can sound right and be wrong. I design for that, and you can check each 
 
 ## Experience
 
-**Hewlett Packard Enterprise** · Software Engineer, Industry Capstone · *Sept 2026 – Present*<br>
+**Hewlett Packard Enterprise** · Software Engineer, Industry Capstone · *Sept 2026 to Present*<br>
 Building a console that turns a plain-English operator question into the right NonStop REST API calls.
 
-**C-Suite Comp** · AI Engineer Intern · *Jul 2026 – Present*<br>
+**C-Suite Comp** · AI Engineer Intern · *Jul 2026 to Present*<br>
 Building data pipelines and AI features on Google Cloud that turn public SEC filings into searchable data.
 
-**CU Boulder** · Graduate Teaching Assistant, Remote Sensing · *Aug 2026 – Present*<br>
+**CU Boulder** · Graduate Teaching Assistant, Remote Sensing · *Aug 2026 to Present*<br>
 Built the course's land-use classification benchmark and took a from-scratch CNN to 93% accuracy.
 
-**CU Boulder** · Graduate Research Assistant · *May 2026 – Aug 2026*<br>
+**CU Boulder** · Graduate Research Assistant · *May 2026 to Aug 2026*<br>
 Built a dividend forecasting service covering 340 companies, with 83% accuracy on declaration dates.
 
-**Techpeek** · Full Stack Engineer Intern · *Sept 2024 – Jan 2025*<br>
+**Techpeek** · Full Stack Engineer Intern · *Sept 2024 to Jan 2025*<br>
 Designed subscriptions and usage billing for an AI product: 25 REST APIs, load-tested to 300 requests/second.
 
 ## Tools I use

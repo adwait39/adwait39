@@ -1,4 +1,5 @@
 """Draws the profile graphics as plain SVG, in light and dark. Run: python scripts/build_assets.py"""
+import math
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
@@ -32,14 +33,29 @@ def svg(w, h, body, title):
 
 
 def hero(t):
-    b = text(0, 62, "Adwait Desai", t["ink"], 58, 700, "start")
-    b += text(2, 106, "Software Engineer and AI Engineer", t["a"], 26, 600, "start")
-    facts = [("0 of 20", "tricks got a false promise from my agent"), ("2 s to 0.5 s", "wait before my voice agent speaks"), ("32 in 10 weeks", "milestones delivered, steadily")]
-    for i, (big, small) in enumerate(facts):
-        x = 2 + i * 330
-        b += f'<rect x="{x}" y="146" width="36" height="3" fill="{t["a"]}"/>'
-        b += text(x, 188, big, t["ink"], 30, 700, "start") + text(x, 216, small, t["dim"], 17, 400, "start")
-    return svg(1000, 232, b, "Adwait Desai, Software Engineer and AI Engineer")
+    """Name banner. The dots on the right are a wave, drawn as a halftone."""
+    edge = t["line"] if t is THEMES["dark"] else "#0b2447"
+    b = ('<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1a33"/>'
+         '<stop offset="0.6" stop-color="#0f2f5c"/><stop offset="1" stop-color="#15508f"/></linearGradient></defs>'
+         f'<rect x="1" y="1" width="998" height="298" rx="18" fill="url(#g)" stroke="{edge}" stroke-width="1.5"/>')
+    for col in range(25):
+        for row in range(14):
+            x, y = 560 + col * 17.5, 32 + row * 18
+            crest = 150 - 70 * math.sin((24 - col) / 24 * math.pi * 1.7 - 0.9)
+            near = math.exp(-((y - crest) / 48) ** 2)
+            fade = min(1, col / 9)
+            b += f'<circle cx="{x:.1f}" cy="{y}" r="{1.3 + 5.2 * near * fade:.1f}" fill="#7cc4ff" opacity="{(0.10 + 0.80 * near) * fade:.2f}"/>'
+    b += text(48, 104, "Adwait Desai", "#ffffff", 62, 700, "start")
+    b += text(50, 146, "Software and AI Engineer", "#7cc4ff", 27, 600, "start")
+    b += text(50, 190, "I build AI systems that check their facts,", "#dbe9f9", 20, 400, "start")
+    b += text(50, 217, "and the backends that keep them running.", "#dbe9f9", 20, 400, "start")
+    x = 50
+    for label in ("M.S. CS, CU Boulder", "Graduating May 2027"):
+        w = len(label) * 8.3 + 30
+        b += f'<rect x="{x}" y="241" width="{w:.0f}" height="32" rx="16" fill="#ffffff" fill-opacity="0.12"/>'
+        b += text(x + w / 2, 262, label, "#ffffff", 15, 600)
+        x += w + 10
+    return svg(1000, 300, b, "Adwait Desai, Software and AI Engineer")
 
 
 def frontdoor(t):

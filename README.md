@@ -1,6 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Adwait Desai, Software Engineer and AI Engineer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Adwait Desai, Software and AI Engineer. M.S. CS at CU Boulder, graduating May 2027."></picture>
 
-I build backend systems and the AI products that run on them. I'm finishing my M.S. in Computer Science at CU Boulder (May 2027) and working as an AI Engineer Intern at C-Suite Comp.
+I'm an AI Engineer Intern at C-Suite Comp, working on data pipelines and LLM features. In my own projects I care most about one question: how do you know the AI is right?
 
 **[LinkedIn](https://linkedin.com/in/adwaitpdesai)** &nbsp;·&nbsp; **[Email](mailto:adwaitd393@gmail.com)**
 

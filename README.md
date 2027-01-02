@@ -71,13 +71,13 @@ A model can sound right and be wrong. I design for that, and you can check each 
 ## Experience
 
 **Hewlett Packard Enterprise** · Software Engineer, Industry Capstone · *Sept 2026 to Present*<br>
-Building a console that turns a plain-English operator question into the right NonStop REST API calls.
+Designing the disk management screens for a web portal that brings NonStop system administration into the browser.
 
 **C-Suite Comp** · AI Engineer Intern · *Jul 2026 to Present*<br>
 Building data pipelines and AI features on Google Cloud that turn public SEC filings into searchable data.
 
 **CU Boulder** · Graduate Teaching Assistant, Remote Sensing · *Aug 2026 to Present*<br>
-Built the course's land-use classification benchmark and took a from-scratch CNN to 93% accuracy.
+Built the course's land cover classification competition: 27,000 satellite images, 10 classes, a baseline to beat and a submission checker.
 
 **CU Boulder** · Graduate Research Assistant · *May 2026 to Aug 2026*<br>
 Built a dividend forecasting service covering 340 companies, with 83% accuracy on declaration dates.
